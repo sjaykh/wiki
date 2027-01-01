@@ -53,6 +53,8 @@
 ## Writing
 
 * [✍️ Looking Back](writing/looking-back/README.md)
+  * [2027](writing/looking-back/2027/README.md)
+    * [2027 January](writing/looking-back/2027/2027-january.md)
   * [2026](writing/looking-back/2026/README.md)
     * [2026 January](writing/looking-back/2026/2026-january.md)
     * [2026 February](writing/looking-back/2026/2026-february.md)
@@ -61,6 +63,7 @@
     * [2026 - May, June, July](writing/looking-back/2026/2026-may-june-july.md)
     * [2026 - August](writing/looking-back/2026/2026-august.md)
     * [2026 - Sept, October, November](writing/looking-back/2026/2026-sept-october-november.md)
+    * [2026 - December](writing/looking-back/2026/2026-december.md)
   * [2025](writing/looking-back/2025/README.md)
     * [2025 January](writing/looking-back/2025/2023-march.md)
     * [2025 February](writing/looking-back/2025/2023-march-1.md)
