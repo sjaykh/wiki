@@ -64,6 +64,7 @@
     * [2026 - August](writing/looking-back/2026/2026-august.md)
     * [2026 - Sept, October, November](writing/looking-back/2026/2026-sept-october-november.md)
     * [2026 - December](writing/looking-back/2026/2026-december.md)
+    * [40 Questions 2026](writing/looking-back/2026/40-questions-2026.md)
   * [2025](writing/looking-back/2025/README.md)
     * [2025 January](writing/looking-back/2025/2023-march.md)
     * [2025 February](writing/looking-back/2025/2023-march-1.md)
